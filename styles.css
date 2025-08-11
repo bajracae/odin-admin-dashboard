@@ -1,0 +1,104 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.container {
+	display: grid;
+	grid-template-columns: 1fr 4fr;
+	background-color: lightblue;
+	height: 100vh;
+}
+
+.sidebar {
+	background-color: #1992d4;
+	display: grid;
+	grid-template-rows: 1fr auto-fit;
+}
+
+.menu {
+	display: grid;
+	grid-template-rows: 1fr 1fr;
+}
+
+.main {
+	display: grid;
+	grid-template-rows: 1fr 4fr;
+}
+
+.header {
+	background-color: #fff;
+	display: grid;
+	grid-template-rows: 1fr 1fr;
+}
+
+.search {
+	background-color: lightgoldenrodyellow;
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+}
+
+.bar {
+	background-color: aquamarine;
+}
+
+.profile-details {
+	background-color: aqua;
+}
+
+.user-info {
+	background-color: lightseagreen;
+
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+}
+
+.user-details {
+	background-color: bisque;
+}
+
+.action-buttons {
+	background-color: orange;
+}
+
+.content {
+	background-color: #e2e8f0;
+	display: grid;
+	grid-template-columns: 3fr 1fr;
+}
+
+.projects {
+	background-color: lightgreen;
+
+	/* Come back to this one v */
+	display: grid;
+	grid-template-rows: 1fr 9fr;
+}
+
+.projects-header {
+	text-align: left;
+}
+
+.projects-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 15px;
+}
+
+.card {
+	background-color: tan;
+}
+
+.side-content {
+	background-color: lightyellow;
+	display: grid;
+	grid-template-rows: 4fr 3fr;
+}
+
+.announcements {
+	background-color: lightpink;
+}
+
+.trending {
+	background-color: lightcoral;
+}
